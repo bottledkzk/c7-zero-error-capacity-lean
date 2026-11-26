@@ -1,0 +1,34 @@
+C7 zero-error capacity
+
+This project incorporates material from the following Apache-2.0 projects.
+The license text is included in LICENSE.
+
+Pjotr Buys, Sven Polak and Jeroen Zuiddam
+Copyright (c) 2026 Pjotr Buys, Sven Polak, Jeroen Zuiddam
+https://github.com/spectra-research/shannon-capacity-lean
+Commit aa21eeb12b75b0413d3fa9fb4208b5d0bf2c4d65
+
+ShannonBounds/Defs.lean is their strong-power and Shannon-capacity definition
+and supporting lemmas. Module declarations and one import path were updated
+for Lean and Mathlib v4.35.0. The theorem statements and proofs are retained.
+The tables S3b and K4a in construction/data/rules.json and in the packed
+certificate originate in ShannonBounds/Substitutions.lean and TerminalCodes.lean.
+ShannonBounds/BaseC7Data.lean is the source of the base word and port tables.
+
+Ravi Tandon
+https://github.com/tandonravi/C7-Shannon-Capacity-Heterogeneous-Recursion
+Commit c753408492dde92a239708986d16c15dbf6c3235
+
+construction/data/base_c7.json is a copy of data/base_c7.json in Tandon's
+verification package. It transcribes the base word set I0, auxiliary X, eight
+private pairs and transversals PH/PV from the Buys–Polak–Zuiddam data, with the
+explicit exchanges for the strengthened ten-symbol support. The original
+367-word independent set was found by Sven Polak and Alexander Schrijver,
+"New lower bound on the Shannon capacity of C7 from circular graphs",
+Information Processing Letters 143 (2019), 37–40.
+The S3b and K4a tables use Tandon's transcription of the BPZ sources.
+
+The reference schedule and the integer in construction/data/tang-size.txt
+are from Leo Tang's 30 October 2026 public certificate.
+https://github.com/gomyway/c9-shannon-c7-lower-bound-certificate
+Commit b5d6c2c2c981f89f5c62f3db9d26dab045464f81
